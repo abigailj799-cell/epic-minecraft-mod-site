@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="pageTransitions/pg5.css" rel="stylesheet">
+    <script defer src="script.js"></script>
+    <link rel="icon" type="image/x-icon" href="favicon/feedback.png">
+</head>
+<body>
+<header>
+    <div class="nav">
+        <a href="index.html">Back To Home</a>
+    </div>
+</header>
+<h1 class="white">Feedback</h1>
+    <div class="blue"><div class="center"><form action="/feedback.php">
+ <br>
+  <input type="text" id="fname" name="fname" placeholder="Enter Your Name"><br>
+    <input type="text" id="lname" name="lname" placeholder="Email"><br><br>
+  <p>Did you Enjoy our Website?</p>
+  <input type="radio" name="enjoyed" value="yes">Yes<br>
+    <input type="radio" name="enjoyed" value="somewhat">Somewhat<br>
+      <input type="radio" name="enjoyed" value="no">No  
+      <br>
+        <br>
+        How did you hear about us? <br> <br>
+        <input type="checkbox">Social Media<br>
+            <input type="checkbox">Friend<br> 
+            <input type="checkbox">Family Member <br>
+           <input type="checkbox">Online Ad<br>
+            <input type="checkbox">Other<br>
+        <br><br>
+  Comment :<br>        
+        <textarea rows="6" cols="50" name="commentfield"></textarea>
+        <br>
+        <p>Which Modloader Do You Prefer?</p>
+        <select name="modloaderChooser">
+          <option value="fabric">Fabric</option>
+          <option value="forge">Forge</option>
+          <option value="quilt">Quilt</option>
+          <option value="neoforge">Neoforge</option>
+          <option value="none">None</option>
+        </select>
+        <br>
+        <br>
+        <input TYPE="submit" value="Send Feedback">
+        <input TYPE="reset" value="Reset">
+</form> </div></div>
+<div class="grassBlock"><img src="other images/mcGrassBlock.png"></div>
+<p style="padding-bottom: 10%;"></p>
+<footer>Not affiliated with &copy Mojang Studios. All game assets, images, content, and trademarks belong to their respective owners.<p>&copy 2026 Abigail Johnson</p></footer>
+</body>
+</html>
